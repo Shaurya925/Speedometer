@@ -1,0 +1,59 @@
+body {
+    width: 90vw;
+    height: 90vh;
+    display: grid;
+    place-items: center;
+}
+
+/* .container {
+    border: 3px solid black;
+} */
+
+.clippath {
+    width: 300px;
+    height: 250px;
+    background-color: rgb(21, 21, 126);
+    position: relative;
+    clip-path: circle(50% at 50% 90%);
+}
+
+.cl-input {
+    margin-top: 20px;
+    display: flex;
+    position: relative;
+    left: 5%;
+}
+
+.inpt {
+    height: 30px;
+    border: 3px solid rgb(21, 21, 126);
+    border-radius: 10px;
+    outline: none;
+    box-sizing: border-box;
+    padding-left: 10px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.symbol {
+    display: grid;
+    place-items: center;
+    width: 40px;
+    height: 35px;
+    font-size: 30px;
+    font-weight: 900;
+}
+
+.arrow {
+    width: 40%;
+    height: 5px;
+    background-color: yellow;
+    border-radius: 20px;
+    position: absolute;
+    right: 50%;
+    bottom:5px;
+    transform: rotateZ(0deg);
+    transform-origin: 100% 100%;
+    transition: all 1s linear;
+}
